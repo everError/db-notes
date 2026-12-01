@@ -10,6 +10,7 @@
 
 - [SQL Server](./relational/SQLServer/) — Microsoft의 엔터프라이즈 RDBMS
 - [MySQL](./relational/MySQL/) — 웹 서비스에서 가장 널리 사용되는 오픈소스 RDBMS
+- [PostgreSQL](./relational/PostgreSQL/) — 확장(Extension) 구조와 표준 SQL 준수에 강점을 가진 오픈소스 ORDBMS. 선언적 파티셔닝 기본 제공
 
 ---
 
@@ -28,6 +29,7 @@
 시간의 흐름에 따라 발생하는 데이터를 효율적으로 저장하고 조회하는 데 특화되어 있습니다. IoT, 모니터링, 로그 분석 등에 주로 사용됩니다.
 
 - [InfluxDB](./time-series/influxdb/) — 시계열 데이터 전용으로 설계된 고성능 데이터베이스. Retention Policy, 다운샘플링 기능 내장
+- [TimescaleDB](./time-series/timescaledb/) — PostgreSQL을 시계열 데이터베이스로 확장하는 Extension. 자동 파티셔닝(Hypertable), 압축, Continuous Aggregate 제공
 
 ### Vector
 
